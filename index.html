@@ -1,0 +1,19 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>SolSlip · Swap lab</title><link rel=stylesheet href=style.css>
+<header>◒ SolSlip <a href="https://www.coingecko.com/en/api">Data by CoinGecko API</a></header>
+<main><section><small>SOLANA &nbsp; / &nbsp; SWAP LAB</small><h2>Test a buy</h2>
+<select id=kind aria-label="Address type"><option>Pool</option><option>Token</option></select>
+<input id=addr placeholder="Solana address" aria-label="Solana address">
+<input type=password id=key placeholder="Optional CoinGecko Demo key" autocomplete=off aria-label="Demo key">
+<button id=load>Fetch snapshot</button> <button id=reset>Demo</button>
+<p id=statusLine role=status></p>
+<label>Buy amount<input type=number id=size value=500 step=any></label>
+<select id=unit aria-label=Currency><option>USD</option><option>SOL</option></select>
+<label id=depthLabel>Demo pool depth · USD<input type=number id=depth value=50000></label>
+</section><section><small id=pair></small><h2 id=summary></h2>
+<div id=stats></div><p id=flow></p>
+<strong>Split-order planner</strong> · 2% impact target
+<div id=bars></div><p id=plan></p>
+<button id=csv>Export CSV ↓</button>
+</section></main>
+<footer>Balanced constant-product estimate · No fees, routing or market drift. Actual slippage can differ, especially in concentrated pools. No wallet or execution.</footer>
+<script src=app.js></script></html>
